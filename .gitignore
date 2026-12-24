@@ -1,0 +1,23 @@
+# Whitelist: only what is listed here is versioned. docs, dist, keys and personal config never leave this PC.
+/*
+!/fonte/
+!/ferramentas/
+!/nuget.config
+!/README.md
+!/LICENSE
+!/THIRD-PARTY-NOTICES.txt
+!/.gitignore
+!/.gitattributes
+bin/
+obj/
+__pycache__/
+*.user
+*.suo
+.vs/
+*.log
+*.bak
+*.zip
+*.guardado
+config.json*
+devices.json*
+tinytuya.json*

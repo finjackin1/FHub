@@ -1,0 +1,41 @@
+FHub - Avisos de terceiros
+==========================
+
+O FHub em si é distribuído sob a GNU General Public License v3.0
+(arquivo LICENSE).
+
+
+1. DISTRIBUÍDO JUNTO COM O PROGRAMA
+-----------------------------------
+
+.NET 10 Runtime, WPF e Windows Forms
+  MIT License
+  Copyright (c) .NET Foundation and Contributors
+  https://github.com/dotnet/runtime
+  https://github.com/dotnet/wpf
+  https://github.com/dotnet/winforms
+
+
+2. REFERÊNCIAS (código reescrito em C#, nada distribuído)
+---------------------------------------------------------
+
+tinytuya: protocolo local da lâmpada
+  MIT License
+  https://github.com/jasonacox/tinytuya
+
+tuya-device-sharing-sdk: login por QR
+  MIT License
+  https://github.com/tuya/tuya-device-sharing-sdk
+
+QR Code generator library, do Project Nayuki: desenho do gerador de QR
+  MIT License
+  https://www.nayuki.io/page/qr-code-generator-library
+
+A licença MIT é compatível com a GPLv3.
+
+
+3. MARCAS
+---------
+
+Arno, Elgin, Robobloq, Tuya, Smart Life e Home Assistant pertencem aos
+seus donos. O FHub não tem ligação com nenhum deles.
