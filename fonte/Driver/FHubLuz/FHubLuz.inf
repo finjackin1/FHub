@@ -1,0 +1,60 @@
+; FHubLuz: fita do FHub como aparelho da Iluminacao Dinamica (HID LampArray virtual, UMDF 2). Windows 11 ou mais novo.
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = HIDClass
+ClassGuid   = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Provider    = %Autor%
+DriverVer   = 12/31/2026,1.2.0.0
+CatalogFile = FHubLuz.cat
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %Nome%
+
+[SourceDisksFiles]
+FHubLuz.dll = 1
+
+[Manufacturer]
+%Autor% = Aparelhos, NTamd64.10.0...22000
+
+[Aparelhos.NTamd64.10.0...22000]
+%Nome% = FHubLuz, Root\FHubLuz
+
+[FHubLuz.NT]
+CopyFiles = Arquivos
+Include   = MsHidUmdf.inf, WUDFRD.inf
+Needs     = MsHidUmdf.NT, WUDFRD_LowerFilter.NT
+
+[FHubLuz.NT.HW]
+Include = MsHidUmdf.inf, WUDFRD.inf
+Needs   = MsHidUmdf.NT.HW, WUDFRD_LowerFilter.NT.HW
+
+[FHubLuz.NT.Services]
+Include = MsHidUmdf.inf, WUDFRD.inf
+Needs   = MsHidUmdf.NT.Services, WUDFRD_LowerFilter.NT.Services
+
+[FHubLuz.NT.Filters]
+Include = WUDFRD.inf
+Needs   = WUDFRD_LowerFilter.NT.Filters
+
+[FHubLuz.NT.Wdf]
+UmdfService                = FHubLuz, FHubLuz_Umdf
+UmdfServiceOrder           = FHubLuz
+UmdfKernelModeClientPolicy = AllowKernelModeClients
+UmdfFileObjectPolicy       = AllowNullAndUnknownFileObjects
+UmdfMethodNeitherAction    = Copy
+UmdfFsContextUsePolicy     = CanUseFsContext2
+
+[FHubLuz_Umdf]
+UmdfLibraryVersion = 2.31.0
+ServiceBinary      = %13%\FHubLuz.dll
+
+[Arquivos]
+FHubLuz.dll
+
+[Strings]
+Autor = "FHub"
+Nome  = "Fita de LED (FHub)"

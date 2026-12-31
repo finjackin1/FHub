@@ -48,6 +48,7 @@ if ($Rapido) {
         $o = & $dn publish (Join-Path $raiz 'fonte\FHub\FHub.csproj') -c Release -r win-x64 --self-contained true -p:PublishReadyToRun=false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -o $pub -nologo -v q 2>&1 | Out-String
         if ($LASTEXITCODE -ne 0) { Write-Host $o; throw 'publish falhou' }
         New-Item -ItemType Directory -Force (Join-Path $pub 'programas') | Out-Null
+        $pub = (Get-Item $pub).FullName # %TEMP% pode vir curto (FINJAC~1) e estragar o Substring abaixo
         foreach ($p in $programas) {
             $s = Join-Path $tmp "p-$($p.Name)"
             Compilar (Join-Path $p.FullName "$($p.Name).csproj") 'Release' $s

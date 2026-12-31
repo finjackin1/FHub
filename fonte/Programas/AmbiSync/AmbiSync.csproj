@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Programa do FHub: vira programas\AmbiSync.dll (fita RGBIC do monitor, pelo USB). Sem dependências. -->
+  <!-- Programa do FHub: vira programas\AmbiSync.dll (apagar e acender os monitores). Sem dependências. -->
   <PropertyGroup>
     <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
@@ -8,7 +8,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>AmbiSync</RootNamespace>
     <AssemblyName>AmbiSync</AssemblyName>
-    <Version>1.2.0</Version>
+    <Version>2.0.0</Version>
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
