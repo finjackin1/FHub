@@ -6,7 +6,7 @@ namespace FHub;
 public static class Versao
 {
     public const int Contrato = 1;
-    public const string Hub = "1.0.0";
+    public const string Hub = "1.1.0";
 }
 
 /// <summary>Marca o .dll como programa do FHub e aponta a classe que implementa <see cref="IPrograma"/>.</summary>
