@@ -37,5 +37,5 @@ A licença MIT é compatível com a GPLv3.
 3. MARCAS
 ---------
 
-Arno, Elgin, Robobloq, Tuya, Smart Life e Home Assistant pertencem aos
+Arno, Elgin, Tuya, Smart Life e Home Assistant pertencem aos
 seus donos. O FHub não tem ligação com nenhum deles.

@@ -1,12 +1,12 @@
 # FHub
 
-Fita de LED, ventilador, lâmpada e inicialização do Windows num programa só.
+Monitores, ventilador, lâmpada e inicialização do Windows num programa só.
 
 Existe também a [versão para Linux](https://github.com/finjackin1/FHub-linux).
 
 ## O que ele faz
 
-- **Fita (AmbiSync):** a fita de LED atrás do monitor acompanha as cores da tela. Também apaga e acende os monitores.
+- **Monitores (AmbiSync):** apaga e acende os monitores.
 - **Ventilador (VentiladorArno):** velocidades, timer, rotinas e agenda pelo Bluetooth.
 - **Lâmpada (LightWireless):** liga, desliga, intensidade e temperatura pela rede de casa.
 - **Inicialização (Largada):** tira programas da fila lenta do Windows e abre pelo Agendador de Tarefas.
@@ -20,7 +20,6 @@ Foi feito para estes modelos. Outros podem não funcionar.
 
 | Parte | Aparelho |
 |---|---|
-| Fita | Robobloq USB (`1A86:FE07`) |
 | Ventilador | Arno Ultra Silence Force com Bluetooth |
 | Lâmpada | Elgin Smart 15W (Tuya, protocolo local 3.5) |
 
