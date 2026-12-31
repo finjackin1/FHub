@@ -1,6 +1,6 @@
 # FHub
 
-Monitores, ventilador, lâmpada e inicialização do Windows num programa só. E um programinha separado para a fita de LED.
+Monitores, ventilador, lâmpada e inicialização do Windows num programa só.
 
 Existe também a [versão para Linux](https://github.com/finjackin1/FHub-linux).
 
@@ -20,7 +20,6 @@ Foi feito para estes modelos. Outros podem não funcionar.
 
 | Parte | Aparelho |
 |---|---|
-| Fita | Robobloq USB para monitor de 27" (`1A86:FE07`, 65 LEDs) |
 | Ventilador | Arno Ultra Silence Force com Bluetooth |
 | Lâmpada | Elgin Smart 15W (Tuya, protocolo local 3.5) |
 
@@ -33,10 +32,6 @@ Foi feito para estes modelos. Outros podem não funcionar.
 **Lâmpada:** na aba dela, digite o User Code do app Smart Life ou Tuya Smart e escaneie o QR com o app. Esse login ainda não foi testado do começo ao fim. A internet só é usada nesse passo; depois o controle é local.
 
 A chave da lâmpada fica em `dados\lightwireless\config.json`. Não compartilhe esse arquivo.
-
-**Fita de LED (`FitaWindows.exe`):** é separada do FHub. **Só serve para esta fita exata: Robobloq USB de 27", com 65 LEDs** (17 na direita, 31 em cima, 17 na esquerda, começando embaixo à direita). Em outro tamanho ou modelo as cores saem no lugar errado ou a fita nem acende. A fita segue as cores do monitor principal. O ícone perto do relógio escolhe o modo (Filme, Jogo ou Vivo), a luz fraquinha em cena escura e a cor da parede. Compile o `fonte\FitaWindows` com `cargo build --release` e deixe o `.exe` abrindo com o Windows.
-
-**Fita na Iluminação Dinâmica (opcional, experimental, Windows 11 22H2 ou mais novo):** o driver virtual `FHubLuz` faz a fita aparecer em Configurações > Personalização > Iluminação Dinâmica. Com a chave da fita ligada lá, valem as cores do Windows; desligada, a fita segue a tela. Sem o driver, ela segue a tela sempre. Compile com `ferramentas\compilar-driver.ps1` (precisa do MSVC e do WDK) e, como administrador, rode `dist\driver\driver-instalar.ps1`. Ele põe um certificado local na lista de confiança do Windows e apaga a chave privada. Para desfazer, `driver-remover.ps1`.
 
 ## Requisitos
 

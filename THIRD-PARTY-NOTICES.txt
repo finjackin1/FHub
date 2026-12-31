@@ -15,13 +15,6 @@ O FHub em si é distribuído sob a GNU General Public License v3.0
   https://github.com/dotnet/wpf
   https://github.com/dotnet/winforms
 
-Só no driver FHubLuz (opcional):
-
-ArduinoHidForWindows: descritor HID LampArray
-  MIT License
-  Copyright (c) Microsoft Corporation
-  https://github.com/microsoft/ArduinoHidForWindows
-
 
 2. REFERÊNCIAS (código reescrito em C#, nada distribuído)
 ---------------------------------------------------------
@@ -44,5 +37,5 @@ A licença MIT é compatível com a GPLv3.
 3. MARCAS
 ---------
 
-Arno, Elgin, Robobloq, Tuya, Smart Life e Home Assistant pertencem aos
+Arno, Elgin, Tuya, Smart Life e Home Assistant pertencem aos
 seus donos. O FHub não tem ligação com nenhum deles.

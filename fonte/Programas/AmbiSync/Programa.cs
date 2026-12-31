@@ -42,7 +42,7 @@ public sealed class Config
     }
 }
 
-/// <summary>Apagar e acender os monitores. A fita de LED saiu daqui: agora é da Iluminação Dinâmica do Windows (fonte\FitaWindows).
+/// <summary>Apagar e acender os monitores. A fita de LED saiu daqui: virou um programa próprio, o Bleed.
 /// O id e o nome do .dll continuam "ambisync" para não perder os atalhos e as opções de quem já usava.</summary>
 public sealed class Programa : IPrograma
 {
